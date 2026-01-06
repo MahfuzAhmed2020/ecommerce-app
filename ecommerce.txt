@@ -1,0 +1,40 @@
+
+
+
+
+INSERT INTO users (name, email, password) VALUES ('Md Mahfuz', 'test999@gmail.com', 'TestTest123!');   #Active
+
+INSERT INTO users (name, email, password) VALUES ('joe biden', 'joe999@gmail.com', 'TestTest123!');   
+
+
+http://localhost/phpmyadmin
+POST http://localhost/ecommerce-app/api/auth/register.php
+
+http://localhost/ecommerce-app/api/products/list.php
+
+http://localhost/ecommerce-app/ui/products.php
+
+
+
+POST http://localhost/ecommerce-app/api/cart/add.php
+Body (raw JSON):
+{
+  "product_id": 1,
+  "quantity": 2
+}
+GET http://localhost/ecommerce-app/api/cart/view.php
+
+
+POST http://localhost/ecommerce-app/api/orders/checkout.php
+
+
+
+
+http://localhost/ecommerce-app/create_user.php
+
+
+-- Delete a single user by email
+DELETE FROM users WHERE email = 'Koche@gmail.com';
+
+
+INSERT INTO users(name,email,password) VALUES('tik tok','tom@gmail.com','TestTese123!');
